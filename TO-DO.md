@@ -1,0 +1,1 @@
+1 dolar en Chile es diferente a 1 dolar en Haiti. El banco mundial usa lo que se llama PPP, Paridad de poder de compra, purchaising parity power, que es un indice que corrige esa distorcion a nivel macro (Andrés Schuschny)
